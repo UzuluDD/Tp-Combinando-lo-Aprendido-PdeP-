@@ -1,0 +1,72 @@
+[
+  {
+    "id": "a9d5494d-fde6-41fe-8f48-dd94ce90a1b6",
+    "titulo": "Walter",
+    "descripcion": "Al final no murio",
+    "estado": "PENDING",
+    "vencimiento": "12/12/2012",
+    "dificultad": 3,
+    "creacion": "2026-11-18T21:18:02.974Z",
+    "ultimaedicion": "2026-11-18T21:18:53.023Z"
+  },
+  {
+    "id": "6606e4fc-e392-4f28-940a-066fc581b657",
+    "titulo": "Fernando ariel olguin",
+    "descripcion": "El que se tira un pedo en cosquin",
+    "estado": "PENDING",
+    "vencimiento": "12/12/2012",
+    "dificultad": 1,
+    "creacion": "2026-11-18T21:19:33.830Z",
+    "ultimaedicion": null
+  },
+  {
+    "id": "b5ef242c-d90d-4733-9c12-f3cb758e7baf",
+    "titulo": "Fabrizio GTA 6",
+    "descripcion": "Fue muy caro el gta 6 cancelen todo",
+    "estado": "CANCELED",
+    "vencimiento": "18/11/2026",
+    "dificultad": 3,
+    "creacion": "2026-11-18T21:27:21.582Z",
+    "ultimaedicion": "2026-11-18T21:51:07.415Z"
+  },
+  {
+    "id": "244890bd-bd08-4499-a407-32ab529df7d8",
+    "titulo": "Seba ",
+    "descripcion": "Seba tambien quiere jugar gta 6",
+    "estado": "CANCELED",
+    "vencimiento": "20/02/2012",
+    "dificultad": 3,
+    "creacion": "2026-11-18T21:27:57.174Z",
+    "ultimaedicion": null
+  },
+  {
+    "id": "b7ebcad2-c263-4751-b9f4-af8c0fc7cf57",
+    "titulo": "Carlitos",
+    "descripcion": "futbol5",
+    "estado": "IN-PROGRESS",
+    "vencimiento": "hola",
+    "dificultad": 2,
+    "creacion": "2026-11-18T21:39:59.469Z",
+    "ultimaedicion": null
+  },
+  {
+    "id": "9b5a0527-e0b9-4f6b-b901-d2a0f66d0764",
+    "titulo": "Carlitos test",
+    "descripcion": "Hola",
+    "estado": "PENDING",
+    "vencimiento": "Sans",
+    "dificultad": 2,
+    "creacion": "2026-11-18T21:44:10.830Z",
+    "ultimaedicion": null
+  },
+  {
+    "id": "2914624c-e743-4614-a734-a62fe037a191",
+    "titulo": "Carlitos 3",
+    "descripcion": "Nuevo test",
+    "estado": "FINISHED",
+    "vencimiento": "20/02/2007",
+    "dificultad": 2,
+    "creacion": "2026-11-18T21:49:36.009Z",
+    "ultimaedicion": null
+  }
+]
